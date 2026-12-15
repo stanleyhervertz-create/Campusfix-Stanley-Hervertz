@@ -4,7 +4,7 @@
 
 ![CampusFix Use Case Diagram](use-case-diagram.png)
 
-The diagram shows the four main actors who interact with CampusFix: Student, University Staff, Maintenance Staff and University Management. It shows how students and university staff report facilities problems and track their requests, while maintenance staff update and resolve assigned requests. University Management views requests, prioritises them, assigns staff, closes completed requests and identifies recurring problems. Drawing the diagram clarified that recording a maintenance request happens as part of the Report Problem process, rather than being a separate goal started by an actor. It also made the responsibilities of the different actors clearer and allowed the twelve functional requirements carried forward from Week 3 to be linked to use cases.
+The diagram is showing the four main actors who interact with CampusFix: Student, University Staff, Maintenance Staff and University Management. It shows how students and university staff report facilities problems and track their requests, while maintenance staff update and resolve assigned requests. University Management views requests, prioritises them, assigns staff, closes completed requests and identifies recurring problems. Drawing the diagram clarified that recording a maintenance request happens as part of the Report Problem process, rather than being a separate goal started by an actor. It also made the responsibilities of the different actors clearer and allowed the twelve functional requirements carried forward from Week 3 to be linked to use cases.
 
 ## Changes and clarifications made to Week 3
 
